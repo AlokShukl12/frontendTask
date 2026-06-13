@@ -32,3 +32,4 @@ npm run typecheck
 - Inspector edits update the active ReactFlow graph state, not a backend.
 - The simulated API error toggle is global and intended only to demonstrate query error states.
 "# frontendTask" 
+"# frontendTask" 
